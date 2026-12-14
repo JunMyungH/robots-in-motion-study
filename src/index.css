@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-tuc-green: #008c4f;
+
+  --color-accent: #1b6047;
+  --color-accent-hover: #134a36;
+
+  --color-tuc-gray: #808080;
+  --color-tuc-gray-light: #e6e6e6;
+
+  --font-sams: Arial, Helvetica, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply m-0 bg-white text-neutral-900 antialiased font-sans;
+  }
+
+  a {
+    @apply text-accent underline underline-offset-2;
+  }
+
+  button:not(:disabled) {
+    @apply cursor-pointer;
+  }
+
+  button:disabled {
+    @apply cursor-not-allowed opacity-50;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-accent outline-offset-4;
+  }
+
+  input[type="radio"], input[type="checkbox"] {
+    accent-color: var(--color-accent);
+  }
+}
