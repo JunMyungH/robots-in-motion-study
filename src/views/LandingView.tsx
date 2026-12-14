@@ -114,8 +114,8 @@ export default function LandingView({
                         so that you can resume on the same device.
 
                         When you finish the study, your responses are
-                        sent via a Cloudflare-hosted API to the research
-                        team's restricted Academic Cloud storage.
+                        sent to the research team's restricted Academic Cloud storage
+                        and it would be stored up to 90 days.
 
                         Please do not include names or other identifying
                         details in your free-text answers.
