@@ -104,7 +104,7 @@ export default function LandingView({
                     <li>Participation is voluntary and you may stop at any time.</li>
                     <li>
                         We do not ask for your name, email address or any other
-                        direct identifier. A few optional background questions
+                        direct identifier. A few background questions
                         (such as age group and occupation) help us describe who
                         took part. You may choose "Prefer not to answer" for background
                         questions if you do not wish to disclose the information.
