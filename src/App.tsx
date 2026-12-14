@@ -448,7 +448,7 @@ function App() {
                             variant="secondary"
                             onClick={reset}
                         >
-                            Withdraw and delete local answers
+                            Withdraw the survey
                         </Button>
 
                         {error &&
