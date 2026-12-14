@@ -153,7 +153,7 @@ export default function LandingView({
                 </div>
 
                 <p className="mt-4 text-neutral-700">
-                    I understand that the background questions are optional and
+                    I understand that there exist some background questions and 
                     that I may discontinue my participation without giving a reason.
                 </p>
 
