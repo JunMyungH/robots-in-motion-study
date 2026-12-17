@@ -1,6 +1,6 @@
 import type { ClipList, Session, StudyStep } from "../types/study";
 
-const STORAGE_KEY = "rim_nextcloud_session_v2";
+const STORAGE_KEY = "rim_nextcloud_session_main_v1";
 const NEXTCLOUD_CLIP_BASE = "https://tu-clausthal.files.academiccloud.de/public.php/dav/files/fJ74F8WjimAk5tw/clips/";
 
 function nextcloudClipUrl(clipId: string): string {
